@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calendrier de l'Avent</title>
+  <meta name="theme-color" content="#c91f3c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Figtree:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#accueil"><span class="brand-mark" aria-hidden="true">❄</span><span id="brandText">Calendrier</span></a>
+    <nav class="links" id="links" aria-label="Navigation">
+      <a href="#accueil">Accueil</a>
+      <a href="#calendrier">Le calendrier</a>
+      <button class="link-btn" id="navToday" type="button">Case du jour</button>
+    </nav>
+    <span class="pill" id="navCount"></span>
+    <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- ACCUEIL / HERO -->
+    <section class="hero" id="accueil">
+      <canvas id="snow" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <h1 id="title">Calendrier de l'Avent</h1>
+        <p class="hero-sub" id="sub"></p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" id="ctaToday" type="button">▶ Ouvrir la case du jour</button>
+          <a class="btn btn-ghost" href="#calendrier">Voir le calendrier</a>
+        </div>
+        <p class="countdown" id="countdown" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- LES 24 CASES -->
+    <section class="calendar" id="calendrier">
+      <div class="calendar-bg" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Les 24 cases</h2>
+          <p id="legend"></p>
+        </div>
+        <div class="grid" id="grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><span id="footerText"></span></footer>
+
+  <!-- VUE D'UN JOUR -->
+  <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-label="Case du jour">
+    <div class="modal-bar">
+      <button class="icon-btn" id="mClose" type="button">✕ Fermer</button>
+      <div class="modal-nav">
+        <button class="icon-btn" id="mPrev" type="button" aria-label="Jour précédent">‹</button>
+        <button class="icon-btn" id="mNext" type="button" aria-label="Jour suivant">›</button>
+      </div>
+    </div>
+    <div class="modal-scroll" id="modalScroll"><div class="day" id="day"></div></div>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden><img alt=""></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
