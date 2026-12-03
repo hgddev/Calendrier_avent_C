@@ -98,7 +98,7 @@ const DAYS = {
 
 
   3: {
-    layout: "cinema",               // letter | polaroid | gallery | cinema | split | mosaic
+    layout: "lettre",               // letter | polaroid | gallery | cinema | split | mosaic
     emoji: "🎄",                      // petit symbole derrière la porte
     cover: "assets/jour-03/IMG_9646.JPEG",// (optionnel) image visible derrière la porte
     title: "Nous et la nourriture une grande histoire d'amour",
@@ -119,13 +119,45 @@ const DAYS = {
 
     ],
     videos: [
-      "assets/jour-03/IMG_5053.MP4",                  // fichier dans le dépôt
-      "assets/jour-03/IMG_5315.MP4",                  // fichier dans le dépôt
-      "assets/jour-03/IMG_9470.MP4",                  // fichier dans le dépôt
+      "assets/jour-03/IMG_5053.MP4",
+      "assets/jour-03/IMG_5315.MP4",
+      "assets/jour-03/IMG_9470.MP4",
 
     ],
   },
-  4: { layout: "cinema", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
+
+
+  4: {
+    layout: "polaroid",               // letter | polaroid | gallery | cinema | split | mosaic
+    emoji: "🎄",                      // petit symbole derrière la porte
+    cover: "assets/jour-04/IMG_0190.JPEG",// (optionnel) image visible derrière la porte
+    title: "Nous, nos bétises et nos fous rires",
+    text: "Cette fois c'est pour se remémorer certains moments rigolos et mignons ensembles, bon ya pas tout parce qu'il faut en garder pour les autres cases mais ya déjà de quoi sourire je te rassure !\n J'aimerais te rappeler que tu es uen fille superbe et que tu m'épates tout les jours, je te serait toujours reconnaissant par rapport à tout ce que tu as fait pour moi ! \n Tu as su me soutenir dans les moments difficiles et ça je m'en souviendrais pour toujours !!\nPour la case d'aujourd'hui je te propose de te remémorer de smoments divers comme des moments drôles qu'on a passé ensembles ou encore des moments mignons !\n Je t'aime fort ma vie <3 ",   // \n = nouveau paragraphe
+    signature: "Ton amoureux",        // (optionnel, layout "letter")
+    photos: [
+      { src: "assets/jour-04/IMG_0190.JPEG", caption: "" },
+      { src: "assets/jour-04/IMG_5458.JPEG", caption: "" },
+      { src: "assets/jour-04/IMG_9664.JPEG", caption: "" },
+      { src: "assets/jour-04/IMG_8545.JPEG", caption: "" },
+      { src: "assets/jour-04/12F5A66E-9D1A-4B80-B013-D46B47609475.JPEG", caption: "" },
+      { src: "assets/jour-04/IMG_5681.JPEG", caption: "" },
+
+
+
+    ],
+    videos: [
+      "assets/jour-04/IMG_0044.MP4",
+      "assets/jour-04/IMG_9459.MP4",
+      "assets/jour-04/IMG_1924.MP4",
+      "assets/jour-04/IMG_7881.MP4",
+      "assets/jour-04/IMG_6823.MP4",
+      "assets/jour-04/IMG_5843.MP4",
+      "assets/jour-04/IMG_5493.MP4",
+
+    ],
+  },
+
+
   5: { layout: "split", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
   6: { layout: "mosaic", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
   7: { layout: "letter", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
