@@ -45,22 +45,86 @@ const CONFIG = {
 
 const DAYS = {
   1: {
-    layout: "polaroid",               // letter | polaroid | gallery | cinema | split | mosaic
+    layout: "lettre",               // letter | polaroid | gallery | cinema | split | mosaic
     emoji: "🎄",                      // petit symbole derrière la porte
     cover: "assets/jour-01/25FC2359-025F-4CC4-8374-865111F2774E.JPEG",// (optionnel) image visible derrière la porte
     title: "Notre rencontre",
-    text: "Tout a commencé après un message que tu as reçu sur ton compte instagram... Je treouvé pae hasard en scrollat sur mon compte ! La première chose qui a attiré mon attention c'est le fait que tu faisait du vélo, comme moi  !\nLa vérité c'est que je suis tombé amoureux de toi dès notre première sortie",   // \n = nouveau paragraphe
+    text: "Pour commencer JE T'AIME ! \nTout a commencé après un message que tu as reçu sur ton compte instagram... Je t'ai trouvée par hasard en scrollant sur mon compte ! La première chose qui a attiré mon attention c'est le fait que tu faisait du vélo, comme moi  !\nLa vérité c'est que je suis tombé amoureux de toi dès notre première sortie\n Je tenait à te dire que depuis que je suis avec toi je ne vois plus le temps passer, tu es mon amoureuse depuis plus de 1 ans et demi et on ne sen rend même pas compte. Depuis le début aucun jour ne se ressemble, j'adore tout les moments que l'ont a passé emsebles depuis le début !! en plus ce calendrier va te rapeler plein de souvenir que l'ont a passé ensembles !\n J'aime être avec toi car être avec toi m'apaise.\n même si c'est aps tout les jours facile, je sais que même sije fais souvent des erreurs j'ai jaais autant aimé quelqu'un de ma vie et je pourrais tout faire pour toi\nEn se moment notamment je fais des erreurs et je m'en veux, je ne veut pas te perdre tu sais tu es l'amour de ma vie et je ferai tout pour que ça reste ainsi",   // \n = nouveau paragraphe
     signature: "Ton amoureux",        // (optionnel, layout "letter")
     photos: [
-      "assets/jour-01/IMG_4403.JPEG",
-      { src: "assets/jour-01/IMG_4702.JPEG", caption: "Dès le premier jour" },
+      { src: "assets/jour-01/IMG_4403.JPEG", caption: "La première fois au campus" },
+      { src: "assets/jour-01/IMG_4702.JPEG", caption: "Notre première photo de couple" },
+      { src: "assets/jour-01/IMG_4726.JPEG", caption: "La première fois que tu est veue me voir à une course" },
+      { src: "assets/jour-01/25FC2359-025F-4CC4-8374-865111F2774E.JPEG", caption: "Mon anniversaire, tu  étais magnifique" },
+      { src: "assets/jour-01/56674FB0-9BBA-46FB-A096-C3F144C40C92.PNG", caption: "Staterpackkk" },
+      { src: "assets/jour-01/IMG_4661.JPEG", caption: "Après mon anniversaire !!" },
+
+
     ],
     videos: [
-      "assets/jour-01/video.mp4",                  // fichier dans le dépôt
+      "assets/jour-01/IMG_4716.MP4",                  // fichier dans le dépôt
     ],
   },
-  2: { layout: "polaroid", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
-  3: { layout: "gallery", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
+
+  2: {
+    layout: "cinema",               // letter | polaroid | gallery | cinema | split | mosaic
+    emoji: "🎄",                      // petit symbole derrière la porte
+    cover: "assets/jour-02/b.JPEG",// (optionnel) image visible derrière la porte
+    title: "Nos premières sorties",
+    text: "Tu te souviens ? \n Pour ton anniversaire, on avait été proche de la mer la ou on avait mangé une salade et mangé du gateau !\nTu avais soufflé les bougies dans la voiture et on arrivait plus a respirer !\n et on avait ensuite été en bas sur la plage de galets avec un beau coucher de soleil\n Nos premieres sorties sont inoubliables, nos sorties vélo, nos sorties shopping, ou même les toutes les fois oû tu m'avait ramené de l'école !\nLa décla d'aujourd'hui c'est que j'ai jamais été aussi fière de toi de ma vie chaques jours tu deviens plus forte et tu me plais encore plus chaques jours, tu seras uen super infirmière je le sais !!! Ma future infirmlière à moi <3 tu me feras toutes mes piqures et mes prises de sang !!\nJe sais que c'est pas grand chose ce calendrier mais j'essaie de faire remonter nos premiers souvenirs à nous ! Car finalement je crois que le plus important c'est de pas oublier les débuts !\n En tout cas sache que je t'aimerais toujours quoi qu'il arrive je serait là je te le promet <3\nhugo_davx4 ;)",   // \n = nouveau paragraphe
+    signature: "Ton amoureux",        // (optionnel, layout "letter")
+    photos: [
+      { src: "assets/jour-02/a.JPEG", caption: "" },
+      { src: "assets/jour-02/b.JPEG", caption: "" },
+      { src: "assets/jour-02/IMG_5011.JPEG", caption: "" },
+      { src: "assets/jour-02/IMG_5038.JPEG", caption: "" },
+      { src: "assets/jour-02/IMG_4986.JPEG", caption: "" },
+      { src: "assets/jour-02/IMG_4996.JPEG", caption: "" },
+      { src: "assets/jour-02/IMG_5300.JPEG", caption: "" },
+      { src: "assets/jour-02/IMG_5311.JPEG", caption: "" },
+      { src: "assets/jour-02/IMG_5470.JPEG", caption: "" },
+
+
+    ],
+    videos: [
+      "assets/jour-02/IMG_4992.MP4",                  // fichier dans le dépôt
+      "assets/jour-02/IMG_4999.MP4",                  // fichier dans le dépôt
+      "assets/jour-02/IMG_5276.MP4",
+      "assets/jour-02/IMG_5444.MP4",
+      "assets/jour-02/IMG_5443.MP4",
+
+    ],
+  },
+
+
+  3: {
+    layout: "cinema",               // letter | polaroid | gallery | cinema | split | mosaic
+    emoji: "🎄",                      // petit symbole derrière la porte
+    cover: "assets/jour-03/IMG_9646.JPEG",// (optionnel) image visible derrière la porte
+    title: "Nous et la nourriture une grande histoire d'amour",
+    text: "Dès le premier jour ou on s'est vu, on est allés a la plage avec un burger king, c'est la que j'ai appris que tu n'aimait pas le fromage\n Et pui il y a les nombreux tacos...\n Nos sorties goûter au lidle\n Ou encore nos jeux tiktok, avec des bonbons bien sure !!!\n tu m'as aussi initié aux bols le matin... mais a vrai dire les tiens étaient et soint toujours plus photogéniques que les miens ;)\n\n Aujourd'hui j'aimerais te dire que tout ce que l'ont a vécu m'a permis d'évoluer et c'est surtout grâce à toi, j'ai une copine resplendissante à mes cotés, qui reste toujours souriante et surtout très très très jolie, Jusqu'ici je t'ai trouvé magnifique chaques jours depuis le premier jour sache le <3\n En tout cas j'oublierais jamais les moments de rire et les gros fous rire comme els moments plus tristes ! Chaques moments passé a tes cotés compte énormément a mes yeux !\n\n Je t'aime fort fort fort, Hugo le plus bo",   // \n = nouveau paragraphe
+    signature: "Ton amoureux",        // (optionnel, layout "letter")
+    photos: [
+      { src: "assets/jour-03/IMG_5448.JPEG", caption: "" },
+      { src: "assets/jour-03/IMG_5449.JPEG", caption: "" },
+      { src: "assets/jour-03/IMG_5447.JPEG", caption: "" },
+      { src: "assets/jour-03/IMG_7277.JPEG", caption: "" },
+      { src: "assets/jour-03/IMG_7499.JPEG", caption: "" },
+      { src: "assets/jour-03/IMG_7496.JPEG", caption: "" },
+      { src: "assets/jour-03/IMG_8703.JPEG", caption: "" },
+      { src: "assets/jour-03/IMG_9646.JPEG", caption: "" },
+      { src: "assets/jour-03/IMG_9600.JPEG", caption: "" },
+
+
+
+    ],
+    videos: [
+      "assets/jour-03/IMG_5053.MP4",                  // fichier dans le dépôt
+      "assets/jour-03/IMG_5315.MP4",                  // fichier dans le dépôt
+      "assets/jour-03/IMG_9470.MP4",                  // fichier dans le dépôt
+
+    ],
+  },
   4: { layout: "cinema", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
   5: { layout: "split", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
   6: { layout: "mosaic", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
