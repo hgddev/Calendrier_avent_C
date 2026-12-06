@@ -157,9 +157,81 @@ const DAYS = {
     ],
   },
 
+  5: {
+    layout: "cinema",               // letter | polaroid | gallery | cinema | split | mosaic
+    emoji: "🎄",                      // petit symbole derrière la porte
+    cover: "assets/jour-05/IMG_0294.JPEG",// (optionnel) image visible derrière la porte
+    title: "Nous, nos bétises et nos fous rires",
+    text: "Ajourd'hui, je veux te rappeler quelques moments inoubliables que nous avons partagés, pleins de rires et de complicité !\n Des grimacs surtout et de bons moments de fous rires !",   // \n = nouveau paragraphe
+    signature: "Ton amoureux",        // (optionnel, layout "letter")
+    photos: [
+      { src: "assets/jour-05/IMG_0294.JPEG", caption: "" },
+      { src: "assets/jour-05/81990201-F601-4E86-8980-726A0E8966D4.PNG", caption: "" },
+      { src: "assets/jour-05/IMG_1887.JPEG", caption: "" },
+      { src: "assets/jour-05/IMG_6354.JPEG", caption: "" },
+      { src: "assets/jour-05/IMG_7320.PNG", caption: "" },
+      { src: "assets/jour-05/IMG_8326.JPEG", caption: "" },
+      { src: "assets/jour-05/IMG_9315.JPEG", caption: "" },
+      { src: "assets/jour-05/IMG_9351.JPEG", caption: "" },
+      { src: "assets/jour-05/IMG_9775.JPEG", caption: "" },
 
-  5: { layout: "split", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
-  6: { layout: "mosaic", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
+
+
+    ],
+    videos: [
+      "assets/jour-05/IMG_3999.MP4",
+      "assets/jour-05/IMG_5498.MP4",
+      "assets/jour-05/IMG_6245.MP4",
+      "assets/jour-05/IMG_8549.MP4",
+      "assets/jour-05/IMG_9320.MP4",
+      "assets/jour-05/IMG_9546.MP4",
+      "assets/jour-05/IMG_9618.MP4",
+      "assets/jour-05/IMG_9987.MP4",
+
+
+    ],
+  },
+
+  6: {
+    layout: "mosaic",               // letter | polaroid | gallery | cinema | split | mosaic
+    emoji: "🎄",                      // petit symbole derrière la porte
+    cover: "assets/jour-06/IMG_1796.JPEG",// (optionnel) image visible derrière la porte
+    title: "Nous, nos bétises et nos fous rires",
+    text: "Je vais te remémorer des souvenirs de mémorables qu'on a vécu ensembles lors de notre premier voyage !!!\nAmsterdam !!!\nJe t'aime fort ma vie <3",   // \n = nouveau paragraphe
+    signature: "Ton amoureux",        // (optionnel, layout "letter")
+    photos: [
+      { src: "assets/jour-06/a0b1e4b4-dd72-433f-9199-7c7daf7c1aac.JPEG", caption: "" },
+      { src: "assets/jour-06/FullSizeRender (1).JPEG", caption: "" },
+      { src: "assets/jour-06/FullSizeRender.JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_1751.PNG", caption: "" },
+      { src: "assets/jour-06/IMG_1796.JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_1863.JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_1868.JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_1885.JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_1887 (1).JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_1912.JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_1915.JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_1948.JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_2002.JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_2121.JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_7901.JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_7926.JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_7933.JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_7938.JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_7966.JPEG", caption: "" },
+      { src: "assets/jour-06/IMG_7985.JPEG", caption: "" },
+    ],
+    videos: [
+      "assets/jour-06/IMG_1934.MP4",
+      "assets/jour-06/IMG_2086.MP4",
+      "assets/jour-06/IMG_7881 (1).MP4",
+      "assets/jour-06/IMG_7899.MP4",
+      "assets/jour-06/IMG_7912.MP4",
+      "assets/jour-06/IMG_7915.MP4",
+      "assets/jour-06/IMG_7954.MP4",
+      "assets/jour-06/IMG_7956.MP4",
+    ],
+  },
   7: { layout: "letter", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
   8: { layout: "polaroid", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
   9: { layout: "gallery", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
