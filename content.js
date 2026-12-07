@@ -196,7 +196,7 @@ const DAYS = {
     layout: "mosaic",               // letter | polaroid | gallery | cinema | split | mosaic
     emoji: "🎄",                      // petit symbole derrière la porte
     cover: "assets/jour-06/IMG_1796.JPEG",// (optionnel) image visible derrière la porte
-    title: "Nous, nos bétises et nos fous rires",
+    title: "Nos vacances à asmerdam !",
     text: "Je vais te remémorer des souvenirs de mémorables qu'on a vécu ensembles lors de notre premier voyage !!!\nAmsterdam !!!\nJe t'aime fort ma vie <3",   // \n = nouveau paragraphe
     signature: "Ton amoureux",        // (optionnel, layout "letter")
     photos: [
@@ -232,7 +232,57 @@ const DAYS = {
       "assets/jour-06/IMG_7956.MP4",
     ],
   },
-  7: { layout: "letter", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
+
+  7: {
+    layout: "letter",
+    emoji: "🎄",
+    cover: "assets/jour-07/eef7911f-d1c8-49c9-b7f4-53c5fdced1ac.JPEG",
+    title: "Nos vacances en Pologne tout les deux !!",
+    text: "Cet été, on a été en Pologne chez ta famille. J'ai passé les meilleurs vacances de ma vie à tes cotés auprès de ta famille dans un environnement encore inconnu pour moi !\nJ'ai vraiment adoré rencontrer ta famille de Pologne et passer du temps avec eux que ce soit chez Ewa ou même voir ta mamie et tout le monde !\n On a visité plein d'endroits tu m'as fait découvrir là ou tu a grandis aussi et ça je l'oublierais jamais, c'était tellement bien !\n Tout ça pour dire que c'est avec toi que j'aime passer du temps et c'est avec toi que je veux continuer ma vie, je t'aime fort !",
+    signature: "Ton chat <3",
+    photos: [
+      { src: "assets/jour-07/4b6c95ab-f050-40b0-b60b-71c98854f259.JPEG", caption: "" },
+      { src: "assets/jour-07/05f7f665-f2ba-4994-9ba0-4bd697ebe150.JPEG", caption: "" },
+      { src: "assets/jour-07/7B45F16F-42B8-463A-B7BC-DDD9A4386E7E.JPEG", caption: "" },
+      { src: "assets/jour-07/00906d72-174f-4f03-9250-6f0225f4e2ea.JPEG", caption: "" },
+      { src: "assets/jour-07/d47afc68-0b6e-4bdf-a281-fa72b3e1ac08.JPEG", caption: "" },
+      { src: "assets/jour-07/eef7911f-d1c8-49c9-b7f4-53c5fdced1ac.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9547.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9554.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9561.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9562.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9564.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9570.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9571.PNG", caption: "" },
+      { src: "assets/jour-07/IMG_9584.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9587.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9600 (1).JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9605.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9607.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9611.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9625.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9626.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9646 (1).JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9662.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9683.JPEG", caption: "" },
+      { src: "assets/jour-07/IMG_9688.JPEG", caption: "" },
+    ],
+
+    videos: [
+      "assets/jour-07/IMG_9545.MP4",
+      "assets/jour-07/IMG_9546 (1).MP4",
+      "assets/jour-07/IMG_9551.MP4",
+      "assets/jour-07/IMG_9568.MP4",
+      "assets/jour-07/IMG_9575.MP4",
+      "assets/jour-07/IMG_9577.MP4",
+      "assets/jour-07/IMG_9580.MP4",
+      "assets/jour-07/IMG_9606.MP4",
+      "assets/jour-07/IMG_9618 (1).MP4",
+      "assets/jour-07/IMG_9685.MP4",
+    ],
+  },
+
+
   8: { layout: "polaroid", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
   9: { layout: "gallery", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
   10: { layout: "cinema", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
