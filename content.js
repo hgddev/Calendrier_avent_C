@@ -282,13 +282,13 @@ const DAYS = {
     ],
   },
 
-8: { 
-    layout: "split", 
-    emoji: "🎄", 
-    cover: "assets/jour-08/IMG_0033.JPEG", 
-    title: "MIMIE et MOI", 
-    text: "MIMIE et moi partout !!!\n\nLà ya plein plein plein de photos de nous mignonnes ensemble et drôle des fois ou juste jolies !\nEn tout cas on est très beaux !\nje t'aime fort fort fort ma vie <3", 
-    signature: "ton petit chouchou ;)", 
+  8: {
+    layout: "split",
+    emoji: "🎄",
+    cover: "assets/jour-08/IMG_0033.JPEG",
+    title: "MIMIE et MOI",
+    text: "MIMIE et moi partout !!!\n\nLà ya plein plein plein de photos de nous mignonnes ensemble et drôle des fois ou juste jolies !\nEn tout cas on est très beaux !\nje t'aime fort fort fort ma vie <3",
+    signature: "ton petit chouchou ;)",
     photos: [
       { src: "assets/jour-08/IMG_0033.JPEG", caption: "" },
       { src: "assets/jour-08/IMG_0295.JPEG", caption: "" },
@@ -330,12 +330,69 @@ const DAYS = {
       { src: "assets/jour-08/IMG_9562.JPEG", caption: "" },
       { src: "assets/jour-08/IMG_9648.JPEG", caption: "" },
       { src: "assets/jour-08/IMG_9775 (1).JPEG", caption: "" },
-    ], 
+    ],
     videos: [],
   },
 
-  9: { layout: "gallery", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
-  10: { layout: "cinema", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
+
+  9: {
+    layout: "polaroid",
+    emoji: "🚴‍♀️",
+    cover: "assets/jour-09/C2EB9BC5-47ED-450D-B8AD-D97F51651E61.PNG",
+    title: "Ma cycliste à moi !!",
+    text: "J'adore quand on roule ensemble et qu'on passe du temps ensemble à vélo !! \nJe t'aime beaucoup !!",
+    signature: "❤️",
+    photos: [
+      "assets/jour-09/C2EB9BC5-47ED-450D-B8AD-D97F51651E61.PNG",
+      "assets/jour-09/D3D775AC-6102-49AA-BFD5-F1BBCEBFDB50.PNG",
+      "assets/jour-09/IMG_0115.JPEG",
+      "assets/jour-09/IMG_3992.JPEG",
+      "assets/jour-09/IMG_4001.JPEG",
+      "assets/jour-09/IMG_6707.JPEG",
+      "assets/jour-09/IMG_6734.JPEG",
+      "assets/jour-09/IMG_8526.JPEG",
+      "assets/jour-09/IMG_8673.JPEG",
+      "assets/jour-09/IMG_8691.JPEG"
+    ],
+    videos: [
+      "assets/jour-09/copy_6E7D8356-124B-48D5-8483-FF591206549C.MP4",
+      "assets/jour-09/IMG_3983.MP4",
+      "assets/jour-09/IMG_3999.MP4",
+      "assets/jour-09/IMG_6689.MP4",
+      "assets/jour-09/IMG_6729.MP4",
+      "assets/jour-09/IMG_6740.MP4",
+      "assets/jour-09/IMG_6741.MP4",
+      "assets/jour-09/IMG_8443.MP4"
+    ]
+  },
+
+  10: {
+    layout: "cinema",
+    emoji: "🎬",
+    cover: "assets/jour-10/IMG_5182.JPEG",
+    title: "Des conneries ! Toujours plus de conneries !",
+    text: "Aujourd'hui je veux te rappeler que j'adore quand on fait des conneries ensembles, que ce soit à vélo, en voiture ou même à pied !\nJe t'aime fort ma vie <3",
+    signature: "❤️",
+    photos: [
+      "assets/jour-10/IMG_5182.JPEG",
+      "assets/jour-10/IMG_6108.JPEG",
+      "assets/jour-10/IMG_9106.JPEG"
+    ],
+    videos: [
+      "assets/jour-10/IMG_5054.MP4",
+      "assets/jour-10/IMG_5313.MP4",
+      "assets/jour-10/IMG_5444.MP4",
+      "assets/jour-10/IMG_5456.MP4",
+      "assets/jour-10/IMG_5457.MP4",
+      "assets/jour-10/IMG_6121.MP4",
+      "assets/jour-10/IMG_6570.MP4",
+      "assets/jour-10/IMG_8439.MP4",
+      "assets/jour-10/IMG_8543.MP4",
+      "assets/jour-10/IMG_8720.MP4"
+    ]
+  },
+
+
   11: { layout: "split", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
   12: { layout: "mosaic", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
   13: { layout: "letter", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
