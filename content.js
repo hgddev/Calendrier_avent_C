@@ -393,14 +393,195 @@ const DAYS = {
   },
 
 
-  11: { layout: "split", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
-  12: { layout: "mosaic", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
-  13: { layout: "letter", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
-  14: { layout: "polaroid", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
-  15: { layout: "gallery", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
-  16: { layout: "cinema", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
-  17: { layout: "split", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
-  18: { layout: "mosaic", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
+  11: {
+    layout: "polaroid",
+    emoji: "🎬",
+    cover: "assets/jour-11/IMG_9457.JPEG",
+    title: "Notre périple à Belle-île !",
+    text: "La tu vas voir toutes les dingueries et les souvenirs autant bons que mauvais à belle île !!\nJe t'aime fort ma vie <3",
+    signature: "❤️",
+    photos: [
+      "assets/jour-11/IMG_9457.JPEG",
+      "assets/jour-11/IMG_9467.JPEG",
+      "assets/jour-11/IMG_9474.JPEG",
+      "assets/jour-11/IMG_9485.JPEG"
+    ],
+    videos: [
+      "assets/jour-11/IMG_9462.MP4",
+      "assets/jour-11/IMG_9466.MP4",
+      "assets/jour-11/IMG_9470.MP4",
+      "assets/jour-11/IMG_9477.MP4",
+      "assets/jour-11/IMG_9478.MP4",
+      "assets/jour-11/IMG_9481.MP4"
+    ]
+  },
+
+  12: {
+    layout: "mosaic",
+    emoji: "",
+    cover: "assets/jour-12/IMG_3858.JPEG",
+    title: "ptites grimaces",
+    text: "",
+    signature: "",
+    photos: [
+      "assets/jour-12/IMG_3858.JPEG",
+      "assets/jour-12/IMG_3995.JPEG",
+      "assets/jour-12/IMG_3996.JPEG",
+      "assets/jour-12/IMG_3997.JPEG",
+      "assets/jour-12/IMG_9026.JPEG",
+      "assets/jour-12/IMG_9111.JPEG"
+    ],
+    videos: [
+      "assets/jour-12/IMG_9066.MP4"
+    ]
+  },
+
+  13: {
+    layout: "letter",
+    emoji: "",
+    cover: "assets/jour-13/IMG_8556.JPEG",
+    title: "Toujours la au bon moment",
+    text: "",
+    signature: "",
+    photos: [
+      "assets/jour-13/IMG_8556.JPEG",
+      "assets/jour-13/IMG_8700.JPEG",
+      "assets/jour-13/IMG_8877.JPEG",
+      "assets/jour-13/IMG_8943.JPEG",
+      "assets/jour-13/IMG_8944.JPEG"
+    ],
+    videos: [
+      "assets/jour-13/IMG_8719.MP4",
+      "assets/jour-13/IMG_8720.MP4",
+      "assets/jour-13/IMG_8861.MP4"
+    ]
+  },
+
+  14: {
+    layout: "polaroid",
+    emoji: "",
+    cover: "assets/jour-14/F798A753-E2F0-4126-BE5A-A58AC69E9A0C.JPEG",
+    title: "Activités ludiques et sportives",
+    text: "",
+    signature: "",
+    photos: [
+      "assets/jour-14/F798A753-E2F0-4126-BE5A-A58AC69E9A0C.JPEG",
+      "assets/jour-14/IMG_1961.JPEG",
+      "assets/jour-14/IMG_7985.JPEG",
+      "assets/jour-14/IMG_7986.JPEG",
+      "assets/jour-14/IMG_8412.JPEG",
+      "assets/jour-14/IMG_8465.JPEG"
+    ],
+    videos: [
+      "assets/jour-14/IMG_8438.MP4",
+      "assets/jour-14/IMG_8439.MP4",
+      "assets/jour-14/IMG_8440.MP4",
+      "assets/jour-14/IMG_8467.MP4"
+    ]
+  },
+  15: {
+    layout: "gallery",
+    emoji: "",
+    cover: "assets/jour-15/013C18C0-1538-423E-BF4A-D7A14F576E25.JPEG",
+    title: "toujours en train de grimacer",
+    text: "",
+    signature: "",
+    photos: [
+      "assets/jour-15/013C18C0-1538-423E-BF4A-D7A14F576E25.JPEG",
+      "assets/jour-15/IMG_1796.JPEG",
+      "assets/jour-15/IMG_5865.JPEG",
+      "assets/jour-15/IMG_6562.JPEG",
+      "assets/jour-15/IMG_6701.JPEG",
+      "assets/jour-15/IMG_6783.JPEG",
+      "assets/jour-15/IMG_7494.JPEG",
+      "assets/jour-15/IMG_7832.JPEG",
+      "assets/jour-15/IMG_7906.PNG"
+    ],
+    videos: []
+  },
+
+  16: {
+    layout: "polaroid",
+    emoji: "",
+    cover: "assets/jour-16/IMG_5589.JPEG",
+    title: "mimis",
+    text: "",
+    signature: "",
+    photos: [
+      "assets/jour-16/IMG_5589.JPEG",
+      "assets/jour-16/IMG_5621.JPEG",
+      "assets/jour-16/IMG_5622.JPEG",
+      "assets/jour-16/IMG_6716.JPEG",
+      "assets/jour-16/IMG_6898.JPEG",
+      "assets/jour-16/IMG_6973.JPEG",
+      "assets/jour-16/IMG_7027.JPEG",
+      "assets/jour-16/IMG_7103.JPEG",
+      "assets/jour-16/IMG_7307.JPEG",
+      "assets/jour-16/IMG_7715.JPEG",
+      "assets/jour-16/IMG_7901.JPEG",
+      "assets/jour-16/IMG_9262.JPEG",
+      "assets/jour-16/IMG_9456.JPEG"
+    ],
+    videos: []
+  },
+
+  17: {
+    layout: "polaroid",
+    emoji: "",
+    cover: "assets/jour-17/D3D775AC-6102-49AA-BFD5-F1BBCEFDB50.PNG",
+    title: "Le vélo c'est la vie",
+    text: "",
+    signature: "",
+    photos: [
+      "assets/jour-17/D3D775AC-6102-49AA-BFD5-F1BBCEFDB50.PNG",
+      "assets/jour-17/IMG_5473.JPEG",
+      "assets/jour-17/IMG_6707.JPEG",
+      "assets/jour-17/IMG_6734.JPEG",
+      "assets/jour-17/IMG_7042.JPEG",
+      "assets/jour-17/IMG_8699.JPEG",
+      "assets/jour-17/IMG_8877 (1).JPEG",
+      "assets/jour-17/IMG_9701.JPEG",
+      "assets/jour-17/IMG_9844.JPEG"
+    ],
+    videos: [
+      "assets/jour-17/IMG_3999.MP4",
+      "assets/jour-17/IMG_5460.MP4",
+      "assets/jour-17/IMG_6729.MP4",
+      "assets/jour-17/IMG_6741.MP4",
+      "assets/jour-17/IMG_8856.MP4",
+      "assets/jour-17/IMG_8965.MP4",
+      "assets/jour-17/v24044gl0000d0tgjh7og65nl7f8ra10.MP4"
+    ]
+  },
+  18: {
+    layout: "gallery",
+    emoji: "",
+    cover: "assets/jour-18/IMG_0205.JPEG",
+    title: "premier ete avec toi",
+    text: "",
+    signature: "",
+    photos: [
+      "assets/jour-18/IMG_0205.JPEG",
+      "assets/jour-18/IMG_6097.JPEG",
+      "assets/jour-18/IMG_6108.JPEG",
+      "assets/jour-18/IMG_6118.PNG",
+      "assets/jour-18/IMG_6119.PNG",
+      "assets/jour-18/IMG_6123.PNG",
+      "assets/jour-18/IMG_6556.JPEG",
+      "assets/jour-18/IMG_6597.JPEG",
+      "assets/jour-18/IMG_6821.JPEG"
+    ],
+    videos: [
+      "assets/jour-18/IMG_6096.MP4",
+      "assets/jour-18/IMG_6104.MP4",
+      "assets/jour-18/IMG_6133.MP4",
+      "assets/jour-18/IMG_6138.MP4",
+      "assets/jour-18/IMG_6696.MP4",
+      "assets/jour-18/IMG_6770.MP4"
+    ]
+  },
+
+
   19: { layout: "letter", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
   20: { layout: "polaroid", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
   21: { layout: "gallery", emoji: "", cover: "", title: "", text: "", signature: "", photos: [], videos: [] },
