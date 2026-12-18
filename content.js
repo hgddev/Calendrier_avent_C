@@ -528,12 +528,12 @@ const DAYS = {
   17: {
     layout: "polaroid",
     emoji: "",
-    cover: "assets/jour-17/D3D775AC-6102-49AA-BFD5-F1BBCEFDB50.PNG",
+    cover: "assets/jour-17/D3D775AC-6102-49AA-BFD5-F1BBCEBFDB50.PNG",
     title: "Le vélo c'est la vie",
     text: "",
     signature: "",
     photos: [
-      "assets/jour-17/D3D775AC-6102-49AA-BFD5-F1BBCEFDB50.PNG",
+      "assets/jour-17/D3D775AC-6102-49AA-BFD5-F1BBCEBFDB50.PNG",
       "assets/jour-17/IMG_5473.JPEG",
       "assets/jour-17/IMG_6707.JPEG",
       "assets/jour-17/IMG_6734.JPEG",
